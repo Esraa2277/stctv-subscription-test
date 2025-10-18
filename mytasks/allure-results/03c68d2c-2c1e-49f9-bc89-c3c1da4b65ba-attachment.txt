@@ -1,0 +1,154 @@
+[INFO ] 2025-10-18 16:36:06.382 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                                    Powered by [1mSHAFT v.8.3.20240829[22m                                                    
+                                   Visit SHAFT's user guide [4mhttps://shafthq.github.io/[24m to learn more                                   
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2025-10-18 16:36:06.386 [] ReportManager - Checking for engine updates...
+[INFO ] 2025-10-18 16:36:06.397 [] ReportManager - Initializing Summary Reporting Environment...
+[INFO ] 2025-10-18 16:36:06.397 [main] ReportManager - TestNG run detected...
+[INFO ] 2025-10-18 16:36:06.403 [] ReportManager - Initializing Allure Reporting Environment...
+[INFO ] 2025-10-18 16:36:06.581 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                             Starting execution of suite setup configuration method                                             
+                                          'com.shaft.listeners.internal.ConfigurationHelper.suiteSetup'                                          
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2025-10-18 16:36:06.612 [main] ReportManager - Initializing Properties...
+[INFO ] 2025-10-18 16:36:06.719 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                             Starting execution of load config configuration method                                             
+                                                       'tests.SubscriptionTest.loadConfig'                                                       
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2025-10-18 16:36:06.753 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                                Starting execution of set up configuration method                                                
+                                                         'tests.SubscriptionTest.setUp'                                                         
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[DEBUG] 2025-10-18 16:36:07.811 [] BasicClientConnectionManager - Get connection for route {s}->https://api.github.com:443
+[DEBUG] 2025-10-18 16:36:08.029 [] DefaultClientConnectionOperator - Connecting to api.github.com:443
+[DEBUG] 2025-10-18 16:36:08.967 [] RequestAddCookies - CookieSpec selected: ignoreCookies
+[DEBUG] 2025-10-18 16:36:08.969 [] RequestAuthCache - Auth cache not set in the context
+[DEBUG] 2025-10-18 16:36:08.969 [] RequestTargetAuthentication - Target auth state: UNCHALLENGED
+[DEBUG] 2025-10-18 16:36:08.969 [] RequestProxyAuthentication - Proxy auth state: UNCHALLENGED
+[DEBUG] 2025-10-18 16:36:08.970 [] DefaultClientConnection - Sending request: GET /repos/ShaftHQ/SHAFT_ENGINE/releases/latest HTTP/1.1
+[DEBUG] 2025-10-18 16:36:08.970 [] wire -  >> "GET /repos/ShaftHQ/SHAFT_ENGINE/releases/latest HTTP/1.1[\r][\n]"
+[DEBUG] 2025-10-18 16:36:08.971 [] wire -  >> "Accept: */*[\r][\n]"
+[DEBUG] 2025-10-18 16:36:08.971 [] wire -  >> "Host: api.github.com[\r][\n]"
+[DEBUG] 2025-10-18 16:36:08.971 [] wire -  >> "Connection: Keep-Alive[\r][\n]"
+[DEBUG] 2025-10-18 16:36:08.971 [] wire -  >> "User-Agent: Apache-HttpClient/4.5.13 (Java/23.0.2)[\r][\n]"
+[DEBUG] 2025-10-18 16:36:08.971 [] wire -  >> "Accept-Encoding: gzip,deflate[\r][\n]"
+[DEBUG] 2025-10-18 16:36:08.972 [] wire -  >> "[\r][\n]"
+[DEBUG] 2025-10-18 16:36:08.972 [] headers - >> GET /repos/ShaftHQ/SHAFT_ENGINE/releases/latest HTTP/1.1
+[DEBUG] 2025-10-18 16:36:08.972 [] headers - >> Accept: */*
+[DEBUG] 2025-10-18 16:36:08.972 [] headers - >> Host: api.github.com
+[DEBUG] 2025-10-18 16:36:08.972 [] headers - >> Connection: Keep-Alive
+[DEBUG] 2025-10-18 16:36:08.972 [] headers - >> User-Agent: Apache-HttpClient/4.5.13 (Java/23.0.2)
+[DEBUG] 2025-10-18 16:36:08.972 [] headers - >> Accept-Encoding: gzip,deflate
+[DEBUG] 2025-10-18 16:36:09.376 [] wire -  << "HTTP/1.1 200 OK[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "Date: Sat, 18 Oct 2025 13:36:02 GMT[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "Content-Type: application/json; charset=utf-8[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "Cache-Control: public, max-age=60, s-maxage=60[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "Vary: Accept,Accept-Encoding, Accept, X-Requested-With[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "ETag: W/"8f5c44c4a988dc36db723df18e6cc7da530ce37f42c3be53104ab82ce0ffccc4"[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "Last-Modified: Mon, 06 Oct 2025 22:49:39 GMT[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "X-GitHub-Media-Type: github.v3; format=json[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "x-github-api-version-selected: 2022-11-28[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "Access-Control-Allow-Origin: *[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "Strict-Transport-Security: max-age=31536000; includeSubdomains; preload[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "X-Frame-Options: deny[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "X-Content-Type-Options: nosniff[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.377 [] wire -  << "X-XSS-Protection: 0[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "Content-Security-Policy: default-src 'none'[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "Content-Encoding: gzip[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "Server: github.com[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "Accept-Ranges: bytes[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "X-RateLimit-Limit: 60[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "X-RateLimit-Remaining: 59[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "X-RateLimit-Reset: 1760798161[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "X-RateLimit-Resource: core[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "X-RateLimit-Used: 1[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "Content-Length: 1228[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "X-GitHub-Request-Id: E7F4:181B80:5A20C4:74A431:68F397C1[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] wire -  << "[\r][\n]"
+[DEBUG] 2025-10-18 16:36:09.378 [] DefaultClientConnection - Receiving response: HTTP/1.1 200 OK
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << HTTP/1.1 200 OK
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Date: Sat, 18 Oct 2025 13:36:02 GMT
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Content-Type: application/json; charset=utf-8
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Cache-Control: public, max-age=60, s-maxage=60
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Vary: Accept,Accept-Encoding, Accept, X-Requested-With
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << ETag: W/"8f5c44c4a988dc36db723df18e6cc7da530ce37f42c3be53104ab82ce0ffccc4"
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Last-Modified: Mon, 06 Oct 2025 22:49:39 GMT
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << X-GitHub-Media-Type: github.v3; format=json
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << x-github-api-version-selected: 2022-11-28
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Access-Control-Allow-Origin: *
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << X-Frame-Options: deny
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << X-Content-Type-Options: nosniff
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << X-XSS-Protection: 0
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Content-Security-Policy: default-src 'none'
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Content-Encoding: gzip
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Server: github.com
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Accept-Ranges: bytes
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << X-RateLimit-Limit: 60
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << X-RateLimit-Remaining: 59
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << X-RateLimit-Reset: 1760798161
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << X-RateLimit-Resource: core
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << X-RateLimit-Used: 1
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << Content-Length: 1228
+[DEBUG] 2025-10-18 16:36:09.380 [] headers - << X-GitHub-Request-Id: E7F4:181B80:5A20C4:74A431:68F397C1
+[DEBUG] 2025-10-18 16:36:09.390 [] RestAssuredHttpBuilder - Parsing response as: application/json; charset=utf-8
+[DEBUG] 2025-10-18 16:36:09.390 [] wire -  << "[0x1f][0x8b][0x8][0x0][0x0][0x0][0x0][0x0][0x0][0x3][0xad]WaO[0xdb]:[0x14][0xfd]+V&[0xf4][0xde][0xe3][0xd1][0xa4]M[0x93][0xd2]F[0x9a]6h[0xb][0xec][0x3][0xb0][0x1][0xd3][0x93][0xde]6UN[0xe2]&f[0x8e][0x9d][0xd9]NYW[0xf1][0xdf][0xdf][0xb5][0x93]v"
+[DEBUG] 2025-10-18 16:36:09.391 [] wire -  << "[0x10]1[0xd8][0xa3]| r[0x83]}|}[0xee][0xf1][0xb9]7+[0xa7][0x92][0xcc][0x89][0x9c]\[0xeb]RE[0x9e][0x87]K[0xea]fT[0xe7]U[0xec]&[0xa2][0xf0]$)[0x85][0xf2].s<[0xd7]'[0x1f][0xbc][0xcb][0x93][0x83][0xa3][0xab][0xd9][0xf4][0xec][0xf8][0xdd][0xd9][0x14][0xfe][0xc5][0x8]VDy~[0xe8][0x87]a[0x18][0xc]{[0xce][0x9e][0x83][0x95]"Z[0xcd]^[0xe][0xd3][0xab][0x11][0x1][0xba]*[0x99][0xc0]i[0xb][0xba]~[0xa9][0x9e][0x1d]r[0x3][0xbf]z[0xc3]qA[0xf6][0x18][0x8e][0x9][0xbb][0x85][0xbd]r][0xb0][0xd6]NwHy[0x9c][0xe][0x8d]3o[0xe4][0x6][0xae][0xdf][0xf5][0xc3]^[0xb7][0xbb][0xf]p4u[0xa2][\r]K@R[0xa5]s![0x9d]h[0xe5]0[0x91]Q[0xe][0xec][0xd7][0xe0][0x1d][0x9c]h*[0xb8][0xfa][0x14][0xb][0xfd][0xa5]Y[0x16][0xf4][0x86][0xa3][0xa1]?[0xf4][0xf7][0x1c].R23H[0xce][0xe9][0xe4]t[0xf0][0xa1][0x18]u[0xcf]&[0xd3][0xe0][0xfc]*[[0x9e]O[0xde][0xbd]6[0xdc]/[0xb0][0xc6][0xb2][0xcd][0xbd]}[0xb9]&[0xa8]RD&[0x82]k[0xc2][0xb5]M/[0xe5]^/[0xec][0xf][0x86]o[0x16][0xaf][0x3]@[0xc8]d[0x83]a[0xb7]1[0x9c]?[0xa6][\r][0x3][0xa6][0xbc][0xfb][0xa1][0xef][0x84][0x87][0x10][0xfc]N8y[0x92]D\[0x96][0xed][0xc5][0xb0]f.[0x18][0x13]7[0x80][0xdb]>[0xc6]}Y>[0xba][0xb5][0xb7][0x1][0xd9][0x0]R[0x9e]m[0xf][0x8] +O[0xe8][0x9c][0x0][0xc7]pt[0xa3][0x93][0x8c][0xaa][0xa7][0xd4][0xfe]x[0xa8][0x16]`[0x5]$*[\r][0xb9]5[0x90][\n]"
+[DEBUG] 2025-10-18 16:36:09.391 [] wire -  << "[0xd2]%I[[0xe7][0xad]k[0xf9]8h[0x3][0x1][0xc1][0xde]p[0x88]seo[0xb1][0xc5][0xae]b[0x95]HZZ[0x95]mC[0xc8]= [0x0][0x16]2[0xc3][0x9c][0xfe][0xc0][[0x3][0x3][0x90][0x2]<k;[0xdb][0x4]h[0x1][0x0][0x88],@[0xea][![0xd5][0x8]+[0xaf][0x94]t[0x81][0x93][0xa5][0xa1]Q[0x92][0x84][0xd0][0x5][0xe4]h{[0xf4][0x16][0x14][0x80][0xeb]eI[0xe0][0xf2][0x1d][\n]"
+[DEBUG] 2025-10-18 16:36:09.391 [] wire -  << "[\r]?L[0x9e]g[0xb]Jnf[0xcd][0xeb][0xb2][0x8a][0x19]ML*[0xa9]&3[0x9c][0x16][0xc6]>[0xe6][0x98])r{[0xd7]!.[0xa6][0xb3][0xaf]7[0x93][0xf3][0xf1]1[0xb9][0x1a][0xa8][0xe0][0xfd]$[0x9e][0xfc]k[0xa0]q63>[0x7][0xf0]-[0x83][0x2][0xcd]eD[0xcf][0xc0][0x12][\n]"
+[DEBUG] 2025-10-18 16:36:09.391 [] wire -  << "[0xaa][0xa9][0xca]aF[0x81][0x1][0x1a]0[0x1f][0x9c][0x9f]J([0x8][0xcd][0xc6]`oEQi[0x1c]3[0x0][0xb6][0xa1][0xec]9[0xa5]$My[0xd8][0xbc]J$[0xc1][0x1a]8[0xc3][0xb0][0xce]1[0xde][0xd8][0xe9]u;[0xdd][0xc1][0x95][0xef]G[0xc1] [\n]"
+[DEBUG] 2025-10-18 16:36:09.391 [] wire -  << "[0x7]&[0xc0][0xaa]L9g[0x14][0xf5]Gf[0x8e]e@[0xe5][0xbf]@Z[0xcf]j[0xaa]F[0xf4][0xe9][0x8b]9[0xb6][0x8c]1k[0xfb][0xf9][0xef][0x17][0xba]f}[0xdb][0xd4][0xd0]r+[0xd8]f}[0x1b]6[0x16][0xe9][0x12][0x18]z[0xf5][\n]"
+[DEBUG] 2025-10-18 16:36:09.391 [] wire -  << "[0xfd][0x93]c[0xfd][0x87]B[0xe3][0x1c][0xf3][0x8c][0xa4][0x9f][0xf9].:[0xac][0x8a][0x12]A[0x92]\R[0xe2][0xc2]5[0x1a][0x97][0xda][0xfc]a[0x16]A%[0xc9][0x88][0xec]\[0x83][0x81]w`[0x1c]\[0xa3][0xb9][0x14][0x5][\n]"
+[DEBUG] 2025-10-18 16:36:09.391 [] wire -  << "[0xdd][0xbe][0xdb]EZ[0xc0] [0x80]A[0xbc]DoSR[0x12][0x9e]b[0xb0]i[g[0x10][0xe5]h][0xfc][0x9f][0xaa]qe[0xc5][0x98][0xe7][0xf7][0xfc][0xee][0x13][0xc1][0xe0][0xc]n][0x1d][0x8b]&J[0xf3]l[0x1d][0xcc][0xc0][0xed][0xd5][0xc1][0xc]\[0xff][0xa5][0x82][0xe9]o[0x82][0x1][0xf3]p[0xaf]+Nud[0x9f][0x9d][0x18][0x8]hX[0xe8][0xf5][0xdd][0xc0][0xec]<p[0xbb]/GC`v>HS[0x93][0x12]P|N[0xb8][0x2][@fod[0xce][0xad][0xd0]\H4[0x1][0xe3] [0xf2][0x8]j[0xbb][0x90][0xcb][0x13][0xc2]J"Q[0xc2]@[0xa0]&[0x1e][0x9c][0xe4][0x14]\[0x4]A[0xa3][0xb0][0x3]0)[0x81][0x7][0xcc][0x6][0x2]-=cQR&[0xf4]sr[0xe4][0x9b][0xe0][0x8e][0xe8]w[0xa4][0xa1][0xdd][0x10][0xa6][0xd1]H0C[0x98][0xa7][0x88][0x8b][0x8e](m[0x80][0xc8]\[0x13]iM[0xdb]lq[0x1][0xaf][0xe][0xea][0x16]d|[0xf7]DW[0xf6],[[0xc6][0x13][0xde]K[0x93][0x82][0xe6][0x91][0xd3][0xaa][0xc8][0xbf][0xb9][0xeb]a[0xb4][0x1e]X[0xe1][0xd4][0x89][0xb][0xdc]~X[0xeb][0x17]F[0x90][0xbb][0x97][0xd2][0xcc][0xc8][0x4]3[0xe5][0xc6][0xb3][0xd0]x[0xf2][0xde];[0xa4][0x13][0x8a]TU[0x9a][0xcb]d92[0x9c][0x15][0xc6][0x8b][0x10]dC[0x1]A[0xa8][0xf6][0xa6]:[0xa5][0x97]M[0xf4][0xe8]X[0xd2]t[b[0x86][0x1b]b[0xa8]p[0x93]*[0xa9][0x8a][0x98][0xc8]h=[0xf8])[0xe2]}[0xd7][0x1f][0xd5]\[0xec][0xbb][0xfd][0x17]T[0xf1][0xc0][0xec][0xff][0xd1]:/[0xba][0xb0][0x89]H[0xbe][0x82]Xi[0x1]r[0xb4]je0[0x7]T[0x3][0xfd][0x85]![0xae]a[0xa6]V[0xc6][0x3][0x1d][0xec]3T[0xdb][0xb7][0xce]2[0xc7][0x94]U[0x92] 0[0xbe][0x94]A[0xd7][0x85][0xfe]<X[0xeb]t*%\[0xa9][0x85]r[0xd1]E[0xc5]5-[0xc8][0xf4]{Bl?[0xf3][0x17][0xfa][0x1b][0x4]\[0x8]{[\n]"
+[DEBUG] 2025-10-18 16:36:09.391 [] wire -  << "eSf[0x12]i3[0x4]-[0xef][0x9c]fH[0xc0][0xc4][0xa2][0xe9]R[0xcc]q[0xd6][0x9][0xb7][0xd9]7[0xf2]>[0x15]9[0x8e][0xe1]A[0xc9]sb[0xb7]FtQ[0x15][0xa1][0xbb][0x5]6Z[0xd3]K8[0xb4][0xfb][0x1b][0xe2][0xb6][0x14]N[0x1f][0x12][0xf7][0x99]C[0x9d]8#7h[0xc]M[0xbd][0xa4]1[0xa8]V*[0x13][0xc6][0xdb][0x87][0xf2]Q`[0xf0][0x17][0xe8]_[0xa9]Ds*![0x91][0xe6]S[0xc0][0xae]2l[0xfd][0xff]:`[0xb2][0x5][0x9b][0xed][0x1e]AYh[0xca][0x14][0xf8][0xcc][0xee]n[0xf4][0xdb][0x5][0xc5][0x18]'[0x96][0x4]j`[0xdf]~/uG[0xfe][0xd0]u[0xdd]VwR@5[0xb1][0x1d]k" [0xe9][0xf0])u[0xfb][0x1f][0xa4][0xe2][0x10][0xda][0xb6][0xe][0x0][0x0]"
+[DEBUG] 2025-10-18 16:36:09.392 [] RestAssuredHttpBuilder - Parsed data to instance of: class org.apache.http.conn.EofSensorInputStream
+[DEBUG] 2025-10-18 16:36:09.427 [] BasicClientConnectionManager - Releasing connection org.apache.http.impl.conn.ManagedClientConnectionImpl@58fd6577
+[DEBUG] 2025-10-18 16:36:09.427 [] BasicClientConnectionManager - Connection can be kept alive indefinitely
+[WARN ] 2025-10-18 16:36:10.396 [main] ReportManager - Oct 18, 2025 4:36:10 PM org.openqa.selenium.manager.SeleniumManager lambda$runCommand$1
+[WARN ] 2025-10-18 16:36:10.396 [main] ReportManager - WARNING: There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_141_WINDOWS)); using driver found in the cache
+[INFO ] 2025-10-18 16:36:10.494 [] ReportManager - Loaded OpenCV "opencv_java490".
+[WARN ] 2025-10-18 16:36:10.993 [] ReportManager - 
+[1;33m------------------------------------------------------------------------------------------------------------------------------------------------
+                                          ⚠️ You're using an outdated engine version "8.3.20240829" ⚠️                                          
+                                 Kindly upgrade to the latest one "9.4.20251007" to ensure the best experience.                                 
+                           For more information click here: https://github.com/ShaftHQ/SHAFT_ENGINE/releases/latest .                           
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2025-10-18 16:36:12.987 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '1 out of 1' test cases in the current suite                                        
+                                        Test Method: 'tests.SubscriptionTest.verifySubscriptionPackages'                                        
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2025-10-18 16:36:12.993 [main] ReportManager - Successfully created attachment 'SHAFT Engine Logs - Current Method log: verifySubscriptionPackages'
+[INFO ] 2025-10-18 16:36:12.994 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                             Finished Execution of Test Method: 'tests.SubscriptionTest.verifySubscriptionPackages'                             
+                                                             Test Status: 'Skipped'                                                             
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2025-10-18 16:36:13.004 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                              Starting execution of tear down configuration method                                              
+                                                        'tests.SubscriptionTest.tearDown'                                                        
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2025-10-18 16:36:13.010 [main] ReportManager - 
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                           Starting execution of engine tear down configuration method                                           
+                                        'com.shaft.listeners.internal.ConfigurationHelper.engineTearDown'                                        
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[INFO ] 2025-10-18 16:36:13.011 [main] ReportManager - Successfully created attachment 'SHAFT Engine Logs - Execution log'
